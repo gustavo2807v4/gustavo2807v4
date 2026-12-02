@@ -30,7 +30,7 @@ Assistente de produtividade com captura de tarefas por linguagem natural, memór
 Site institucional com formulário de contato, SEO e deploy em VPS própria.
 `Next.js 16` · `TypeScript` · `Tailwind CSS`
 
-#### 🏆 [Painel de vendas gamificado](https://painel-gcf-tech.vercel.app) · ver no ar
+#### 🏆 [Painel de vendas gamificado](https://github.com/gustavo2807v4/painel-gcf-tech) · [ver no ar](https://painel-gcf-tech.vercel.app)
 Metas de receita recorrente, funil, cobrança, XP e placas de conquista para manter o ritmo de prospecção.
 `React` · `Vite` · `PWA` · `Tailwind CSS`
 
